@@ -4,7 +4,7 @@
 .selected-hero-reference{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:3;pointer-events:none}
 .hero-grid>.hero-photo,.hero-grid>.hero-left-top,.hero-grid>.hero-top-right,.hero-grid>.hero-name,.hero-grid>.hero-intro,.hero-grid>.hero-bottom-left,.hero-grid>.hero-bottom-right,.hero-grid>.side-index{opacity:0;pointer-events:none}
 .extras-section{background:#1b1d1f;border-top:1px solid #ffffff24}.extras-title{font:800 clamp(60px,10vw,140px)/.9 'Barlow Condensed',sans-serif;margin:25px 0 55px}.extras-title span{color:#e32029}.extra-row{display:grid;grid-template-columns:1fr 2fr;gap:30px;border-top:1px solid #ffffff40;padding:32px 0}.extra-row h3{font-size:32px;margin:0 0 15px}.extra-row p,.service-grid p,.faq-list p{color:#afb1b2;line-height:1.7}.extra-row a{font:12px 'DM Mono',monospace;border-bottom:1px solid #e32029;padding-bottom:8px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.service-grid article{border-top:1px solid #ffffff4a;padding-top:25px}.service-grid h3{font-size:30px}.credential-row{display:grid;grid-template-columns:1.4fr 1fr 24px;gap:20px;align-items:center;padding:24px 0;border-top:1px solid #ffffff3a}.credential-row:last-child{border-bottom:1px solid #ffffff3a}.credential-row strong{font-size:25px}.credential-row span{font:11px 'DM Mono',monospace;color:#a6a8aa}.faq-list{max-width:1000px}.faq-list details{border-top:1px solid #ffffff3a;padding:25px 0}.faq-list details:last-child{border-bottom:1px solid #ffffff3a}.faq-list summary{cursor:pointer;font-size:22px}.faq-list p{max-width:720px}.contact-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:7vw;align-items:start}.contact-layout h2{font-size:clamp(80px,10vw,155px)}.contact-overline{margin-top:30px}.contact-mail{font-size:clamp(14px,2vw,25px);overflow-wrap:anywhere}.contact-form{padding-top:15px}.contact-form label{display:block;font:11px 'DM Mono',monospace;letter-spacing:.09em;color:#bfc0c2;margin-bottom:24px}.contact-form input,.contact-form select,.contact-form textarea{display:block;width:100%;margin-top:10px;padding:17px 15px;border:1px solid #55585b;border-radius:0;background:#202225;color:#fff;font:15px 'DM Sans',sans-serif;outline:none}.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:#f12630}.contact-form textarea{resize:vertical}.form-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-form .trap{display:none}.form-submit{background:#d71922;border:0;color:white;width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px 22px;font:12px 'DM Mono',monospace;letter-spacing:.1em}.form-submit:disabled{opacity:.6}.form-status{min-height:25px;color:#e2e3e4;font-size:13px}.form-privacy{font-size:12px;color:#999;line-height:1.6}.form-privacy a{text-decoration:underline}
-@media(max-width:700px){.selected-hero-reference{object-fit:cover;object-position:55% center}.extras-title{font-size:75px}.extra-row,.contact-layout,.service-grid,.form-pair{grid-template-columns:1fr}.credential-row{grid-template-columns:1fr 24px}.credential-row span{grid-column:1;grid-row:2}.credential-row svg{grid-column:2;grid-row:1}.contact-layout h2{font-size:105px}}
+@media(max-width:700px){.selected-hero-reference{object-fit:cover;object-position:55% center}.extras-title{font-size:75px}.extra-row,.contact-layout,.form-pair{grid-template-columns:1fr}.credential-row{grid-template-columns:1fr 24px}.credential-row span{grid-column:1;grid-row:2}.credential-row svg{grid-column:2;grid-row:1}.contact-layout h2{font-size:105px}}
 
 /* FIX: The chosen hero artwork already contains an old header. The opaque
    single React navigation masks those baked-in labels without duplicating them. */
@@ -109,4 +109,16 @@ html,body{overflow-x:hidden;max-width:100%}
 }
 .pakpulse-art strong {
   font: 800 clamp(48px, 8vw, 112px)/.95 'Barlow Condensed', sans-serif;
+}
+
+@media (max-width: 1024px) {
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

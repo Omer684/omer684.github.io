@@ -307,9 +307,36 @@ function App() {
             <span className="mono kicker">[ SELECTED SERVICES ]</span>
             <h2 className="extras-title">WHAT I <span>DO.</span></h2>
             <div className="service-grid">
-              <article><span className="mono">01</span><h3>Data analysis</h3><p>Cleaning, exploration and reporting using Python, Pandas and SQL.</p></article>
-              <article><span className="mono">02</span><h3>Dashboards</h3><p>Clear, useful reporting interfaces for operational and business data.</p></article>
-              <article><span className="mono">03</span><h3>Python workflows</h3><p>Repeatable scripts for data processing and small automation tasks.</p></article>
+              <article>
+                <span className="mono">01</span>
+                <h3>AI Agents &amp; Automation</h3>
+                <p>Automate repetitive tasks and connect your tools with AI agents that handle multi-step workflows and hand off decisions when needed.</p>
+              </article>
+              <article>
+                <span className="mono">02</span>
+                <h3>AI Chatbots</h3>
+                <p>Give customers and teams clear answers from your FAQs, documents, and knowledge bases.</p>
+              </article>
+              <article>
+                <span className="mono">03</span>
+                <h3>Web Scraping</h3>
+                <p>Collect public web data and turn it into structured records for research, monitoring, and reporting.</p>
+              </article>
+              <article>
+                <span className="mono">04</span>
+                <h3>Python Development</h3>
+                <p>Build scripts, integrations, and data pipelines that fit your workflows and cut down on manual work.</p>
+              </article>
+              <article>
+                <span className="mono">05</span>
+                <h3>Data Analysis &amp; Dashboards</h3>
+                <p>Turn raw data into clear reports and dashboards that track the metrics you use to make decisions.</p>
+              </article>
+              <article>
+                <span className="mono">06</span>
+                <h3>Web &amp; Database Development</h3>
+                <p>Build responsive web apps backed by relational databases designed around how you work with your data.</p>
+              </article>
             </div>
           </div>
         </section>
