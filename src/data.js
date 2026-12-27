@@ -57,6 +57,7 @@ export const featured = [
     metric: 'Bilingual search and cited answers',
     stack: 'PYTHON / FLASK / MYSQL / NLP / GEMINI / RSS',
     href: 'https://lnkd.in/p/dMjXt7h6', action: 'WATCH DEMO ON LINKEDIN',
+    repo: 'https://github.com/Omer684/PakPulse',
     visual: 'pakpulse', label: 'PAKISTAN NEWS INTELLIGENCE',
   },
 ];
