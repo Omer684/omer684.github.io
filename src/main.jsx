@@ -190,6 +190,7 @@ function App() {
                     <div className="stack mono">{p.stack}</div>
                     <div className="project-actions">
                       <a href={p.href} target="_blank" rel="noreferrer">{p.action ?? 'EXPLORE PROJECT'} <ArrowUpRight size={17} /></a>
+                      {p.demo && <a className="secondary-action" href={p.demo} target="_blank" rel="noreferrer">WATCH DEMO ON LINKEDIN <ArrowUpRight size={17} /></a>}
                       {p.repo && <a className="secondary-action" href={p.repo} target="_blank" rel="noreferrer">SOURCE <Github size={15} /></a>}
                     </div>
                   </div>
