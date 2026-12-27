@@ -3,7 +3,7 @@
 
 export const profile = {
   location: 'Haripur, Khyber Pakhtunkhwa, Pakistan',
-  availability: 'Open to internships and full-time roles',
+  availability: 'Open to data science, analytics, and ML internships.',
   responseTime: 'Replies within 24 hours',
   email: 'm.omarknb684@gmail.com',
   github: 'https://github.com/Omer684',

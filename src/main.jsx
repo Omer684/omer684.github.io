@@ -138,7 +138,7 @@ function App() {
           <div className="hero-grid">
             <img className="selected-hero-reference" src={asset('selected-hero.png')} alt="Editorial portrait of Muhammad Omer in a black suit" />
             <div className="hero-left-top mono">DATA SCIENCE<br />MACHINE LEARNING<br />INTELLIGENT SYSTEMS <div className="small-rule" /></div>
-            <div className="hero-top-right mono"><span className="red-dot" /> OPEN TO INTERNSHIPS &amp; FULL-TIME ROLES</div>
+            <div className="hero-top-right mono"><span className="red-dot" /> {profile.availability.toUpperCase()}</div>
             <div className="hero-name"><span className="hero-index mono">PORTFOLIO / 2026</span><h1>OMER</h1><p className="full-name mono">MUHAMMAD OMER <span>— DATA SCIENCE</span></p></div>
             <div className="hero-intro"><span className="line" /><p>BUILDING INTELLIGENT<br />SYSTEMS FROM<br />REAL-WORLD DATA.</p><a href="#work" className="hero-cta"><span><ArrowUpRight size={26} /></span> EXPLORE MY WORK</a></div>
             <div className="hero-bottom-left mono"><span className="red-square" /> SCROLL TO EXPLORE <ArrowDown size={15} /></div>
