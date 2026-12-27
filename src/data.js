@@ -51,6 +51,14 @@ export const featured = [
     href: 'https://data-profiler-tool.streamlit.app', repo: 'https://github.com/Omer684/data-profiler-tool',
     visual: 'lens', label: 'DATA EXPLORATION', value: 'DATA', suffix: 'PROFILE / INSPECT / UNDERSTAND',
   },
+  {
+    no: '05', title: 'PakPulse — Pakistan News Intelligence', category: 'NEWS INTELLIGENCE / DATA MINING',
+    summary: 'An individual university semester project that brings Pakistani news into one bilingual platform. PakPulse collects RSS reports, supports English and Urdu search and geographic filtering, and offers a Gemini-powered assistant with links to source articles.',
+    metric: 'Bilingual search and cited answers',
+    stack: 'PYTHON / FLASK / MYSQL / NLP / GEMINI / RSS',
+    href: 'https://lnkd.in/p/dMjXt7h6', action: 'WATCH DEMO ON LINKEDIN',
+    visual: 'pakpulse', label: 'PAKISTAN NEWS INTELLIGENCE',
+  },
 ];
 
 export const pipeline = [
@@ -62,12 +70,12 @@ export const pipeline = [
 ];
 
 export const archive = [
-  ['05', 'Olist E-Commerce SQL Analysis', 'SQL / BUSINESS ANALYTICS', '100K orders across 8 tables. 13 queries on revenue, RFM segments, cohort retention and delivery. Found $13.59M in revenue, with repeat customers only about 3% of the base.', 'https://github.com/Omer684/olist-ecommerce-sql-analysis'],
-  ['06', 'HR Attrition Analysis', 'SQL / PEOPLE ANALYTICS', "10 diagnostic queries on IBM's 1,470-employee dataset, using conditional aggregation, subqueries and window functions.", 'https://github.com/Omer684/hr-attrition-sql-analysis'],
-  ['07', 'Global Suicide Rate Prediction', 'MACHINE LEARNING / MODELING', 'Found and removed data leakage that inflated the score, then reported an honest R² of 0.51.', 'https://github.com/Omer684/global-suicide-rate-prediction'],
-  ['08', 'Fleet Logistics Pro', 'WEB APP / LOGISTICS', 'Live shipment tracking with a Leaflet map, SQLite storage and a dispatch interface.', 'https://github.com/Omer684/Fleet-Logistics-pro'],
-  ['09', 'Net Pulse', 'BASH / NETWORK MONITORING', 'A GUI network monitor for Linux built only with Bash and Zenity, no other dependencies.', 'https://github.com/Omer684/net-pulse'],
-  ['10', 'Library Management System', 'PYTHON / MYSQL', 'A command-line library system on a 3-table MySQL schema with full CRUD and four report types.', 'https://github.com/Omer684/library-management-system'],
+  ['06', 'Olist E-Commerce SQL Analysis', 'SQL / BUSINESS ANALYTICS', '100K orders across 8 tables. 13 queries on revenue, RFM segments, cohort retention and delivery. Found $13.59M in revenue, with repeat customers only about 3% of the base.', 'https://github.com/Omer684/olist-ecommerce-sql-analysis'],
+  ['07', 'HR Attrition Analysis', 'SQL / PEOPLE ANALYTICS', "10 diagnostic queries on IBM's 1,470-employee dataset, using conditional aggregation, subqueries and window functions.", 'https://github.com/Omer684/hr-attrition-sql-analysis'],
+  ['08', 'Global Suicide Rate Prediction', 'MACHINE LEARNING / MODELING', 'Found and removed data leakage that inflated the score, then reported an honest R² of 0.51.', 'https://github.com/Omer684/global-suicide-rate-prediction'],
+  ['09', 'Fleet Logistics Pro', 'WEB APP / LOGISTICS', 'Live shipment tracking with a Leaflet map, SQLite storage and a dispatch interface.', 'https://github.com/Omer684/Fleet-Logistics-pro'],
+  ['10', 'Net Pulse', 'BASH / NETWORK MONITORING', 'A GUI network monitor for Linux built only with Bash and Zenity, no other dependencies.', 'https://github.com/Omer684/net-pulse'],
+  ['11', 'Library Management System', 'PYTHON / MYSQL', 'A command-line library system on a 3-table MySQL schema with full CRUD and four report types.', 'https://github.com/Omer684/library-management-system'],
 ];
 
 export const websites = [

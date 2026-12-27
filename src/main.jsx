@@ -67,6 +67,14 @@ function ContactForm() {
 }
 
 function ProjectVisual({ p }) {
+  if (p.visual === 'pakpulse') {
+    return (
+      <div className="pakpulse-art">
+        <strong>PakPulse</strong>
+        <span className="mono">ENGLISH &amp; URDU NEWS</span>
+      </div>
+    );
+  }
   if (p.visual === 'intel') {
     return (
       <div className="intel-visual">
@@ -128,8 +136,7 @@ function App() {
       <main>
         <section className="hero" id="home">
           <div className="hero-grid">
-            <img className="selected-hero-reference" src={asset('selected-hero.png')} alt="" aria-hidden="true" />
-            <div className="hero-photo"><img src={asset('portrait.webp')} alt="Editorial portrait of Muhammad Omer in a black suit" /><div className="photo-overlay" /></div>
+            <img className="selected-hero-reference" src={asset('selected-hero.png')} alt="Editorial portrait of Muhammad Omer in a black suit" />
             <div className="hero-left-top mono">DATA SCIENCE<br />MACHINE LEARNING<br />INTELLIGENT SYSTEMS <div className="small-rule" /></div>
             <div className="hero-top-right mono"><span className="red-dot" /> OPEN TO INTERNSHIPS &amp; FULL-TIME ROLES</div>
             <div className="hero-name"><span className="hero-index mono">PORTFOLIO / 2026</span><h1>OMER</h1><p className="full-name mono">MUHAMMAD OMER <span>— DATA SCIENCE</span></p></div>
@@ -171,7 +178,7 @@ function App() {
               {featured.map((p, i) => (
                 <div key={p.no} className={'feature-item ' + (i === 0 ? 'first' : '')}>
                   <a className={'project-visual ' + p.visual} href={p.href} target="_blank" rel="noreferrer" aria-label={'Explore ' + p.title}>
-                    <div className="visual-header mono"><span>MO / {p.label}</span><span>{p.no} — 04</span></div>
+                    <div className="visual-header mono"><span>MO / {p.label}</span><span>{p.no} — {String(featured.length).padStart(2, '0')}</span></div>
                     <ProjectVisual p={p} />
                     <div className="visual-footer mono"><span>{p.category}</span><ArrowUpRight size={19} /></div>
                   </a>
@@ -182,7 +189,7 @@ function App() {
                     <p>{p.summary}</p>
                     <div className="stack mono">{p.stack}</div>
                     <div className="project-actions">
-                      <a href={p.href} target="_blank" rel="noreferrer">EXPLORE PROJECT <ArrowUpRight size={17} /></a>
+                      <a href={p.href} target="_blank" rel="noreferrer">{p.action ?? 'EXPLORE PROJECT'} <ArrowUpRight size={17} /></a>
                       {p.repo && <a className="secondary-action" href={p.repo} target="_blank" rel="noreferrer">SOURCE <Github size={15} /></a>}
                     </div>
                   </div>
