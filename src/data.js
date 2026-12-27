@@ -86,7 +86,7 @@ export const skills = [
 
 export const experience = [
   { when: 'LEADERSHIP / GROW PAKISTAN', title: 'Board Director', text: 'Grow Pakistan. A youth-focused leadership role supporting the organisation’s mission to empower young people.', link: ['experience/grow-pakistan-board-director.png', 'VIEW ANNOUNCEMENT ↗'] },
-  { when: '10 JUN – 25 JUL 2026', title: 'Data Science Intern', text: 'M-tech Production & Marketing. Completed an internship programme in the data science domain.', link: ['certificates/mtech-internship.pdf', 'VIEW CERTIFICATE ↗'] },
+  { when: '10 JUN – 25 JUL 2026', title: 'Data Science Intern', text: 'Completed a data science internship at M-tech Production & Marketing.' },
   { when: '01 MAY – 01 JUN 2026', title: 'Data Analytics Virtual Intern', text: 'DecodeLabs. Completed the virtual internship programme in data analytics: cleaned and analysed real-world datasets, then built visual reports and a final analytics report from raw data to recommendation.' },
   { when: '01 JUL – 15 AUG 2025', title: 'Data Science Intern', text: 'Ai Data House. Completed an internship in the data science department: data cleaning, exploratory analysis, model evaluation, and basic regression and classification.' },
 ];
