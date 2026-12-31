@@ -20,39 +20,7 @@ export const stats = [
 
 export const featured = [
   {
-    no: '01', title: 'AI Industry Intelligence', category: 'LIVE DATA / INDUSTRY ANALYTICS',
-    summary: 'A multi-source ETL pipeline that collects live AI job listings and news into a cloud MySQL database, scores news sentiment, and shows hiring and keyword trends in a Streamlit dashboard.',
-    metric: 'Live ETL + sentiment analysis',
-    stack: 'PYTHON / STREAMLIT / MYSQL / PLOTLY / NLP / REST APIS',
-    href: 'https://ai-trend-dashboard.streamlit.app/', repo: 'https://github.com/Omer684/ai-trend-dashboard',
-    visual: 'intel', label: 'LIVE SIGNALS', value: '101', suffix: 'JOB RECORDS · SAMPLE RUN',
-  },
-  {
-    no: '02', title: 'Real-Time License Plate Recognition', category: 'COMPUTER VISION / OPTIMIZATION',
-    summary: 'A CPU-only pipeline: YOLOv8 finds vehicles, Haar cascades localise the plate, EasyOCR reads it, and a Flask dashboard streams results live. Async threads, lazy model loading and resolution capping cut latency 15–20×.',
-    metric: '~0.6 s per frame on CPU',
-    stack: 'PYTHON / YOLOV8 / OPENCV / EASYOCR / FLASK',
-    href: 'https://github.com/Omer684/Real-time-License-Plate-Recognition',
-    visual: 'vision', label: 'COMPUTER VISION', value: 'CV', suffix: 'DETECTION → RECOGNITION',
-  },
-  {
-    no: '03', title: 'Fleet Intelligence Platform', category: 'OPERATIONS / DATA SYSTEMS',
-    summary: 'Forecasts city-zone delivery demand 36 hours ahead with a Random Forest, then uses SciPy linear programming to move idle fleet from surplus zones to deficit zones at minimum cost.',
-    metric: 'R² = 0.94',
-    stack: 'PYTHON / SCIKIT-LEARN / SCIPY / STREAMLIT',
-    href: 'https://github.com/Omer684/fleet-intelligence-platform',
-    visual: 'fleet', label: 'OPERATIONAL INTELLIGENCE', value: '↗', suffix: 'DATA → DECISIONS',
-  },
-  {
-    no: '04', title: 'DataLens — Data Profiler', category: 'DATA QUALITY / ANALYTICS TOOLS',
-    summary: 'Upload a dataset and get instant profiling: IQR-based outlier detection, distribution summaries, and SQL table definitions generated from the inferred schema.',
-    metric: 'Auto-generated SQL DDL',
-    stack: 'PYTHON / PANDAS / STREAMLIT / SQLALCHEMY',
-    href: 'https://data-profiler-tool.streamlit.app', repo: 'https://github.com/Omer684/data-profiler-tool',
-    visual: 'lens', label: 'DATA EXPLORATION', value: 'DATA', suffix: 'PROFILE / INSPECT / UNDERSTAND',
-  },
-  {
-    no: '05', title: 'PakPulse — Pakistan News Intelligence', category: 'NEWS INTELLIGENCE / DATA MINING',
+    no: '01', title: 'PakPulse — Pakistan News Intelligence', category: 'NEWS INTELLIGENCE / DATA MINING',
     summary: 'An individual university semester project that brings Pakistani news into one bilingual platform. PakPulse collects RSS reports, supports English and Urdu search and geographic filtering, and offers a Gemini-powered assistant with links to source articles.',
     metric: 'Bilingual search and cited answers',
     stack: 'PYTHON / FLASK / MYSQL / NLP / GEMINI / RSS',
@@ -60,6 +28,38 @@ export const featured = [
     demo: 'https://lnkd.in/p/dMjXt7h6',
     repo: 'https://github.com/Omer684/PakPulse',
     visual: 'pakpulse', label: 'PAKISTAN NEWS INTELLIGENCE',
+  },
+  {
+    no: '02', title: 'AI Industry Intelligence', category: 'LIVE DATA / INDUSTRY ANALYTICS',
+    summary: 'A multi-source ETL pipeline that collects live AI job listings and news into a cloud MySQL database, scores news sentiment, and shows hiring and keyword trends in a Streamlit dashboard.',
+    metric: 'Live ETL + sentiment analysis',
+    stack: 'PYTHON / STREAMLIT / MYSQL / PLOTLY / NLP / REST APIS',
+    href: 'https://ai-trend-dashboard.streamlit.app/', repo: 'https://github.com/Omer684/ai-trend-dashboard',
+    visual: 'intel', label: 'LIVE SIGNALS', value: '101', suffix: 'JOB RECORDS · SAMPLE RUN',
+  },
+  {
+    no: '03', title: 'Real-Time License Plate Recognition', category: 'COMPUTER VISION / OPTIMIZATION',
+    summary: 'A CPU-only pipeline: YOLOv8 finds vehicles, Haar cascades localise the plate, EasyOCR reads it, and a Flask dashboard streams results live. Async threads, lazy model loading and resolution capping cut latency 15–20×.',
+    metric: '~0.6 s per frame on CPU',
+    stack: 'PYTHON / YOLOV8 / OPENCV / EASYOCR / FLASK',
+    href: 'https://github.com/Omer684/Real-time-License-Plate-Recognition',
+    visual: 'vision', label: 'COMPUTER VISION', value: 'CV', suffix: 'DETECTION → RECOGNITION',
+  },
+  {
+    no: '04', title: 'Fleet Intelligence Platform', category: 'OPERATIONS / DATA SYSTEMS',
+    summary: 'Forecasts city-zone delivery demand 36 hours ahead with a Random Forest, then uses SciPy linear programming to move idle fleet from surplus zones to deficit zones at minimum cost.',
+    metric: 'R² = 0.94',
+    stack: 'PYTHON / SCIKIT-LEARN / SCIPY / STREAMLIT',
+    href: 'https://github.com/Omer684/fleet-intelligence-platform',
+    visual: 'fleet', label: 'OPERATIONAL INTELLIGENCE', value: '↗', suffix: 'DATA → DECISIONS',
+  },
+  {
+    no: '05', title: 'DataLens — Data Profiler', category: 'DATA QUALITY / ANALYTICS TOOLS',
+    summary: 'Upload a dataset and get instant profiling: IQR-based outlier detection, distribution summaries, and SQL table definitions generated from the inferred schema.',
+    metric: 'Auto-generated SQL DDL',
+    stack: 'PYTHON / PANDAS / STREAMLIT / SQLALCHEMY',
+    href: 'https://data-profiler-tool.streamlit.app', repo: 'https://github.com/Omer684/data-profiler-tool',
+    visual: 'lens', label: 'DATA EXPLORATION', value: 'DATA', suffix: 'PROFILE / INSPECT / UNDERSTAND',
   },
 ];
 
@@ -77,7 +77,7 @@ export const archive = [
   ['08', 'Global Suicide Rate Prediction', 'MACHINE LEARNING / MODELING', 'Found and removed data leakage that inflated the score, then reported an honest R² of 0.51.', 'https://github.com/Omer684/global-suicide-rate-prediction'],
   ['09', 'Fleet Logistics Pro', 'WEB APP / LOGISTICS', 'Live shipment tracking with a Leaflet map, SQLite storage and a dispatch interface.', 'https://github.com/Omer684/Fleet-Logistics-pro'],
   ['10', 'Net Pulse', 'BASH / NETWORK MONITORING', 'A GUI network monitor for Linux built only with Bash and Zenity, no other dependencies.', 'https://github.com/Omer684/net-pulse'],
-  ['11', 'Library Management System', 'PYTHON / MYSQL', 'A command-line library system on a 3-table MySQL schema with full CRUD and four report types.', 'https://github.com/Omer684/library-management-system'],
+  ['11', 'Library Management System', 'PYTHON / MYSQL', 'A Python and MySQL command-line app that manages books, members and loans, with reports on overdue loans and borrowing activity.', 'https://github.com/Omer684/library_management_system'],
 ];
 
 export const websites = [

@@ -183,7 +183,7 @@ function App() {
                     <div className="visual-footer mono"><span>{p.category}</span><ArrowUpRight size={19} /></div>
                   </a>
                   <div className="project-detail">
-                    <div className="project-number mono">{p.no} / FEATURED PROJECT</div>
+                    <div className="project-number mono">{p.no} / {i === 0 ? 'MAIN PROJECT' : 'FEATURED PROJECT'}</div>
                     <h3>{p.title}</h3>
                     <div className="metric mono">{p.metric}</div>
                     <p>{p.summary}</p>
@@ -199,7 +199,7 @@ function App() {
             </div>
 
             <div className="pipeline">
-              <div className="archive-heading"><span className="mono kicker">HOW PROJECT 02 WORKS</span><h3>LICENSE-PLATE PIPELINE</h3></div>
+              <div className="archive-heading"><span className="mono kicker">HOW PROJECT 03 WORKS</span><h3>LICENSE-PLATE PIPELINE</h3></div>
               <ol className="pipeline-steps">
                 {pipeline.map(([title, desc], i) => (
                   <li key={title}><span className="mono">STEP {i + 1}</span><strong>{title}</strong><p>{desc}</p></li>
@@ -208,7 +208,7 @@ function App() {
             </div>
 
             <div className="archive">
-              <div className="archive-heading"><span className="mono kicker">ADDITIONAL WORK / 05—10</span><h3>PROJECT ARCHIVE</h3></div>
+              <div className="archive-heading"><span className="mono kicker">ADDITIONAL WORK / 06—11</span><h3>PROJECT ARCHIVE</h3></div>
               {archive.map(([no, name, type, desc, url]) => (
                 <a href={url} target="_blank" rel="noreferrer" className="archive-row" key={no}>
                   <span className="mono">{no}</span>
